@@ -1,89 +1,39 @@
 # adventwh
 
-> Offensive security researcher focused on
-> web and API attack surfaces.
-> No certs. Just proof, consistency, and skill.
+Web & API Penetration Tester — learning in public, documenting everything.  
+Currently building foundation: Linux → Networking → OWASP → Tools → Bug Bounty.  
+📍 Indonesia
 
 ---
 
-## Methodology
-```
-RECON → ENUMERATE → EXPLOIT → DOCUMENT → REPEAT
-```
+## Learning Path
 
-> Understand how developers build it.
-> Find how attackers can break it.
-> Know how defenders detect it.
+| # | Repository | Focus |
+|---|-----------|-------|
+| 01 | [linux-journey](https://github.com/adventwh/01-linux-journey) | Linux fundamentals — OverTheWire Bandit, commands, scripting |
+| 02 | [network-journey](https://github.com/adventwh/02-network-journey) | TCP/IP, HTTP, DNS, Nmap, Wireshark |
+| 03 | [owasp-top10](https://github.com/adventwh/03-owasp-top10) | OWASP Top 10 — methodology, labs, notes |
+| 04 | [tools-usage](https://github.com/adventwh/04-tools-usage) | Burp Suite, ZAP, Caido, Nmap, Python scripts |
+| 05 | [lab-simulation](https://github.com/adventwh/05-lab-simulation) | Local lab setup — DVWA, VulnHub, practice |
+| 06 | [ctf-writeups](https://github.com/adventwh/06-ctf-writeups) | CTF solutions — Hacker101, HackTheBox |
+| 07 | [hackerone-reports](https://github.com/adventwh/07-hackerone-reports) | Bug bounty methodology + report templates |
+| 08 | [project-pentesting](https://github.com/adventwh/08-project-pentesting) | End-to-end pentest projects |
 
 ---
 
 ## Current Focus
 
-- Web & API Penetration Testing (OWASP Top 10 + API Top 10)
-- Custom security tool development in Python
-- Bug bounty hunting on HackerOne
-- Detection Engineering fundamentals (Blue Team)
-
-**Stack:** Python · ZAP · Caido · Kali Linux · Obsidian
-
----
-
-## Arsenal
-
-| Category | Tools |
-|----------|-------|
-| **Scanner** | OWASP ZAP |
-| **Proxy/Manual** | Caido · Burp Suite Community |
-| **Fuzzing** | FFuF · Gobuster |
-| **API Testing** | Postman · Kiterunner · Arjun |
-| **JWT** | jwt_tool |
-| **Recon** | Subfinder · WhatWeb |
-| **Automation** | Python + Requests |
-| **Detection** | Sigma · MITRE ATT&CK |
-| **Notes** | Obsidian |
-
----
-
-## Repositories
-
-| Repository | Description | Status |
-|------------|-------------|--------|
-| [web-api-pentest-notes] | OWASP methodology, payloads, cheatsheets | 🟢 Active |
-| [python-security-tools] | Custom tools built from scratch | 🟡 Building |
-| [ctf-writeups] | Hacker101, HTB, PortSwigger labs | 🟢 Active |
-| [security-learning-journey] | Daily progress documentation | 🟢 Active |
-| [detection-rules] | Sigma rules + MITRE ATT&CK mapping | 🟡 Building |
-| [exploit-development] | Binary exploitation research | 🔴 Planned |
-
----
-
-## The Path
 ```
-Web/API Pentest
-      ↓
-  Bug Bounty
-      ↓
- Exploit Dev
-      ↓
-Vuln Research
+Phase 1 — Foundation (Month 1–3)
+→ Linux: OverTheWire Bandit
+→ Networking: TCP/IP, HTTP, DNS
+→ Web: PortSwigger XSS + SQLi labs
+→ CTF: Hacker101 beginner challenges
 ```
 
 ---
 
-## Latest Write-ups
-<!-- akan diisi setelah artikel pertama publish -->
-- 🔜 Coming soon — currently building foundation
-
----
-
-## Connect
+## Contact
 
 [![HackerOne](https://img.shields.io/badge/HackerOne-adventwh-critical?style=flat-square&logo=hackerone)](https://hackerone.com/adventwh)
-[![Twitter](https://img.shields.io/badge/Twitter-@adventwh-1DA1F2?style=flat-square&logo=twitter)](https://twitter.com/adventwh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-adventwh-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/adventwh)
-[![Medium](https://img.shields.io/badge/Blog-Medium-black?style=flat-square&logo=medium)](https://medium.com/@adventwh)
-
----
-
-*Building in public. Everything documented.*
-*Progress tracked in [security-learning-journey](https://github.com/adventwh/security-learning-journey)*
+[![Email](https://img.shields.io/badge/Email-adventwh.tech@gmail.com-green?style=flat-square&logo=gmail)](mailto:adventwh.tech@gmail.com)
